@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "StashGet",
+  "description": "Find videos, audio, images and files on the current page and open them in StashGet Desktop.",
+  "version": "0.4.0",
+  "permissions": ["activeTab", "contextMenus", "storage", "scripting"],
+  "icons": { "128": "icon.png" },
+  "action": { "default_popup": "popup.html", "default_title": "Send to StashGet" },
+  "background": { "service_worker": "background.js", "type": "module" }
+}

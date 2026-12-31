@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Send to StashGet</title>
+  <link rel="stylesheet" href="popup.css">
+  <script type="module" src="popup.js"></script>
+</head>
+<body>
+  <header><img src="icon.png" width="36" height="36" alt="">StashGet</header>
+  <section hidden>
+    <div class="heading">
+      <strong id="summary" aria-live="polite">Scanning page…</strong>
+      <button id="refresh" type="button">Rescan</button>
+    </div>
+    <fieldset id="filters" aria-label="File type"></fieldset>
+    <fieldset id="results" aria-label="Detected links"></fieldset>
+  </section>
+  <div id="preview" aria-live="polite" hidden></div>
+  <form>
+    <label for="url">Download link</label>
+    <input id="url" type="url" placeholder="Paste an HTTP or HTTPS link" autocomplete="off" spellcheck="false" required>
+    <fieldset>
+      <legend>Download type</legend>
+      <label><input type="radio" name="mode" value="auto" checked> Auto</label>
+      <label><input type="radio" name="mode" value="file"> Direct file</label>
+    </fieldset>
+    <button>Open in StashGet </button>
+  </form>
+</body>
+</html>
